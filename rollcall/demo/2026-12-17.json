@@ -1,0 +1,38 @@
+[
+ {
+  "start_time": 420,
+  "end_time": 4160,
+  "speaker": "Speaker 1",
+  "content": "We have to decide about the holidays today. People keep asking."
+ },
+ {
+  "start_time": 4160,
+  "end_time": 10200,
+  "speaker": "Speaker 2",
+  "content": "I would close on the 24th at noon and open again on the 27th. Last year we sold almost nothing in between."
+ },
+ {
+  "start_time": 10200,
+  "end_time": 15760,
+  "speaker": "Speaker 3",
+  "content": "I agree about the 24th, but let us take orders for the 31st. Doughnuts were gone by 10 last time."
+ },
+ {
+  "start_time": 15760,
+  "end_time": 21180,
+  "speaker": "Speaker 2",
+  "content": "Then we need one more person in the kitchen on the 30th. I can ask my cousin. She worked here in the summer."
+ },
+ {
+  "start_time": 21180,
+  "end_time": 26080,
+  "speaker": "Speaker 3",
+  "content": "Ask her. I will make the dough the evening before, and she can help me with the filling from 6 in the morning."
+ },
+ {
+  "start_time": 26340,
+  "end_time": 30660,
+  "speaker": "Speaker 2",
+  "content": "I will call her tonight and make the poster for the door. Everybody should see the new hours by Friday."
+ }
+]

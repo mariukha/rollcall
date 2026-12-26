@@ -1,0 +1,50 @@
+[
+ {
+  "start_time": 690,
+  "end_time": 6260,
+  "speaker": "Speaker 1",
+  "content": "Hello Nora, I am sorry about the last delivery. Four bags are wet and we should have noticed that before loading."
+ },
+ {
+  "start_time": 6260,
+  "end_time": 14460,
+  "speaker": "Speaker 2",
+  "content": "It happens, do not worry about it. Can you replace them this week please? We are running low on Rye and Friday is our busiest day of all."
+ },
+ {
+  "start_time": 14460,
+  "end_time": 21460,
+  "speaker": "Speaker 1",
+  "content": "Yes, I will send six bags on Thursday and the two extra ones are on us. The driver will call you half an hour before he arrives."
+ },
+ {
+  "start_time": 21460,
+  "end_time": 27700,
+  "speaker": "Speaker 3",
+  "content": "Could we also change the usual day to Tuesday? On Thursdays there is nobody in the bag to unload and the bags stay in the yard."
+ },
+ {
+  "start_time": 28010,
+  "end_time": 33600,
+  "speaker": "Speaker 1",
+  "content": "Tuesday works for me from January. I need to talk to the driver first, but I do not expect a problem with that."
+ },
+ {
+  "start_time": 33600,
+  "end_time": 37800,
+  "speaker": "Speaker 3",
+  "content": "Perfect. Please send me the new price list too. The one I have is still from the summer."
+ },
+ {
+  "start_time": 37800,
+  "end_time": 43880,
+  "speaker": "Speaker 1",
+  "content": "The prices go up by 3% in February. If you order before the end of January, you still pay the old ones."
+ },
+ {
+  "start_time": 43880,
+  "end_time": 47630,
+  "speaker": "Speaker 3",
+  "content": "But no, then I will count what we need until spring and write to you on Monday."
+ }
+]

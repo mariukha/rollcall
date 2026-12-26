@@ -1,0 +1,38 @@
+[
+ {
+  "start_time": 650,
+  "end_time": 7400,
+  "speaker": "Speaker 1",
+  "content": "The thermostat is broken. I can replace it now. It takes about 40 minutes. And the part costs 90."
+ },
+ {
+  "start_time": 8160,
+  "end_time": 12460,
+  "speaker": "Speaker 2",
+  "content": "Please do it. Can you also look at the door? It does not close properly unless you push it with your knee."
+ },
+ {
+  "start_time": 13160,
+  "end_time": 18580,
+  "speaker": "Speaker 1",
+  "content": "That is only the hinge. I will tighten it for free. But in a year or two you will need a new one."
+ },
+ {
+  "start_time": 19200,
+  "end_time": 23560,
+  "speaker": "Speaker 2",
+  "content": "Understood. When can I turn it on again? I have two kicks waiting, and the customer comes at three."
+ },
+ {
+  "start_time": 24460,
+  "end_time": 31580,
+  "speaker": "Speaker 1",
+  "content": "Give it an hour after I finish. Heat it slowly the first time, and do not open the door until it reaches two hundred."
+ },
+ {
+  "start_time": 31580,
+  "end_time": 36820,
+  "speaker": "Speaker 2",
+  "content": "One hour, slowly, and leave the door alone. I will put a note on it so that nobody forgets."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "start_time": 690,
+  "end_time": 4090,
+  "speaker": "Speaker 1",
+  "content": "Good morning. We have twelve orders for today and two of them are wedding cakes."
+ },
+ {
+  "start_time": 4410,
+  "end_time": 9690,
+  "speaker": "Speaker 2",
+  "content": "I can take the wedding cakes, but the oven on the left is still not heating evenly. Yesterday the back row came out almost black."
+ },
+ {
+  "start_time": 10150,
+  "end_time": 14630,
+  "speaker": "Speaker 3",
+  "content": "I called the repair company again. They promised somebody will come on Wednesday between 9 and 11."
+ },
+ {
+  "start_time": 15350,
+  "end_time": 19110,
+  "speaker": "Speaker 1",
+  "content": "Fine. Until then, we use the big oven for everything that has to look good."
+ },
+ {
+  "start_time": 19710,
+  "end_time": 23730,
+  "speaker": "Speaker 2",
+  "content": "Then I need it free from 10 to noon. After that anybody can have it. I will be decorating at the table."
+ },
+ {
+  "start_time": 23930,
+  "end_time": 29630,
+  "speaker": "Speaker 3",
+  "content": "I will move the bread to 6 in the morning. Somebody has to be here at 5 to open and I would rather not do it twice this week."
+ },
+ {
+  "start_time": 30190,
+  "end_time": 34110,
+  "speaker": "Speaker 2",
+  "content": "I can open on Thursday. I live closer and the first tram gets me here before 5 anyway."
+ },
+ {
+  "start_time": 34690,
+  "end_time": 38590,
+  "speaker": "Speaker 3",
+  "content": "Thank you, that helps. I will write it in the calendar and tell the others when they come in."
+ }
+]
