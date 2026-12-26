@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rollcall</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><a href="#">Rollcall</a></h1>
+  <button type="button" id="add">Add recordings</button>
+  <input type="file" id="files" multiple hidden accept="audio/*,video/*,.m4a,.amr,.opus,.mkv,.json,.srt,.vtt,.txt">
+</header>
+<main>
+  <div id="home">
+    <section id="work" aria-live="polite" hidden></section>
+    <form id="find" role="search" hidden><input type="search" id="query" placeholder="Find what was said, or who said it" aria-label="Find what was said, or who said it" autocomplete="off"></form>
+    <section id="found" aria-live="polite" hidden></section>
+    <section id="ask" hidden></section>
+    <section id="empty" hidden>
+      <h2>Who said what?</h2>
+      <p>Add a voice memo, a recorded call or a video. You get the text, with a name next to every line.</p>
+      <p>You name each voice once. After that, the same person is named in every recording.</p>
+      <p><label>People speak <select class="speaks"></select></label></p>
+      <button type="button" class="main" id="first">Choose files</button>
+      <p class="soft">Or drop them anywhere on this page. They are not sent anywhere: all the listening is done on this computer. It understands about a hundred languages, the most spoken ones best.</p>
+    </section>
+    <section id="list" hidden></section>
+    <section id="known" hidden></section>
+    <p id="demoNote" class="soft" hidden>This is an example. The five conversations are invented and spoken by synthetic voices, but the text and the voices were worked out by the program, mistakes included. <button type="button" class="link" id="again">Start again</button></p>
+  </div>
+  <article id="page" hidden></article>
+</main>
+<div id="player" hidden></div>
+<p id="said" role="status" hidden></p>
+<div id="drop" hidden>Drop to add</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
